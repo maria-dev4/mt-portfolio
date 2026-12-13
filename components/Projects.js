@@ -1,5 +1,7 @@
 import { projects } from "@/lib/projects";
 import Reveal from "./Reveal";
+import Magnetic from "./Magnetic";
+import TiltCard from "./TiltCard";
 import { ArrowIcon } from "./Icons";
 
 export default function Projects() {
@@ -27,35 +29,20 @@ export default function Projects() {
               ))}
             </ul>
             <div className="actions">
-              <a
-                className="btn primary"
-                href={project.live}
-                target="_blank"
-                rel="noreferrer"
-              >
+              <Magnetic className="btn primary" href={project.live} target="_blank" rel="noreferrer">
                 Live Demo <ArrowIcon />
-              </a>
-              <a
-                className="btn"
-                href={project.code}
-                target="_blank"
-                rel="noreferrer"
-              >
+              </Magnetic>
+              <Magnetic className="btn" href={project.code} target="_blank" rel="noreferrer">
                 {project.server ? "Client Code" : "GitHub"}
-              </a>
+              </Magnetic>
               {project.server && (
-                <a
-                  className="btn"
-                  href={project.server}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <Magnetic className="btn" href={project.server} target="_blank" rel="noreferrer">
                   Server Code
-                </a>
+                </Magnetic>
               )}
             </div>
           </div>
-          <div className="project-visual">
+          <TiltCard className="project-visual">
             {project.image ? (
               <img src={project.image} alt={`${project.title} screenshot`} />
             ) : (
@@ -64,7 +51,15 @@ export default function Projects() {
                 <strong>{project.title}</strong>
               </div>
             )}
-          </div>
+            <div className="visual-details">
+              <p>Highlights</p>
+              <ul>
+                {project.highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </TiltCard>
         </Reveal>
       ))}
     </section>

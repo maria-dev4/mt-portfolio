@@ -1,3 +1,4 @@
+import Intro from "@/components/Intro";
 import Nav from "@/components/Nav";
 import Spotlight from "@/components/Spotlight";
 import SideSocial from "@/components/SideSocial";
@@ -10,6 +11,7 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <>
+      <Intro />
       <Spotlight />
       <Nav />
       <SideSocial />

@@ -5,7 +5,7 @@ export default function Nav() {
     <header className="nav-wrap">
       <nav className="nav">
         <a href="#top" className="logo">
-          maria<span>.</span>
+          Maria<span>.</span>
         </a>
         <div className="nav-links">
           <a href="#about">About</a>

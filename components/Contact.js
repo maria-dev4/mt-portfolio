@@ -1,5 +1,6 @@
 import { site } from "@/lib/site";
 import Reveal from "./Reveal";
+import Magnetic from "./Magnetic";
 
 export default function Contact() {
   return (
@@ -11,9 +12,9 @@ export default function Contact() {
           I&apos;m looking for a junior full stack developer role or internship where I can help build real products and
           learn from a team. If you have an opening, or just want to say hello, my inbox is always open.
         </p>
-        <a className="btn primary" href={`mailto:${site.email}`}>
+        <Magnetic className="btn primary" href={`mailto:${site.email}`}>
           {site.email}
-        </a>
+        </Magnetic>
       </Reveal>
     </section>
   );
